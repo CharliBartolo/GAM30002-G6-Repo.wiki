@@ -1,0 +1,94 @@
+# Gameplay
+
+## Temperature States
+Players use a temperature manipulating beam gun that fires in two modes, freezing blue beam and a superhot red beam. Objects in the open level spaces will interact with the beam gun in one of four ways.
+
+ - They can only be heated up.
+ - They can only be cooled down.
+ - They can be heated up AND cooled down.
+ - They cannot be heated OR cooled down.
+
+Level spaces will be rather large and open, with puzzles blocking players from reaching the exit of each level. Manipulating the environment with the beam gun will allow players to freely choose how to approach the puzzle with their own solution.
+
+# Mechanics
+## 1. Beamgun
+Beam gun that has two modes:
+ - Blue Beam: Fire cold blue laser beam that triggers COLD effect.
+ - Red Beam: Fire hot red laser beam that triggers HEAT effect.
+
+Beams apply decals to unscripted environments, otherwise apply relevant effects
+
+## 2. Beamgun Reticle
+Beam gun reticle has a marker that slides along the terrain to allow players to know where the beam will go at all times.
+ - Cold reticle is a diamond shape, heat reticle is a circle shape.
+
+
+
+Image. From the perspective of the player, yellow markers range in size depending on the target location the reticle is aimed at. (Source. Destiny 2. Bungie. This image will be replaced with a game image at a later point)
+
+## 3. Temperature Shader System
+Particle system that grows over each object surface when fired.
+ - Blue beam: Small icy crystals grow over the normal surfaces of an object.
+ - Red beam: Ember particle effect emanates over the object.
+
+## 4. Light Crystals
+Inanimate grey crystals that come in two forms
+ - Small floating crystals that the player can pick up and place into a different location. These crystals are slotted into the gun for storage (just one at a time).
+ - Larger crystals floating on the ceiling or stuck in the cavern walls.
+
+The larger crystals can be activated into two states by firing the Beam Gun at them. Once a crystal has been activated, its effect lasts for 30 seconds until turning back into the grey crystal form.
+ - Red Beam: Makes the crystal generate a red hue, lighting the area up in a deep red.
+ - Blue Beam: Makes the crystal generate a blue hue, lighting the area up in a deep blue.
+The smaller crystals can be slot into special lamps that shine a small spotlight onto a target area that the player controls. The colours of light will be a softer colour opposed to their larger crystal cousins. Likewise, they can be activated by shooting the Beam Gun at them and last for 30 seconds.
+
+Both crystals sizes have two light effects that have their own mechanical effect onto the terrain surface and specific structure surfaces.
+ - Red Light: Creates cracks in the ground that generate a thermal updraft, lifting every object (and player) that has a rigidbody tag associated with it up into the air.
+ - Blue Light: Creates a non-friction surface onto the ground that allows every object (and player) that has a rigidbody tag associated with it to slide smoothly along the surfaces.
+
+## 5. Temperature Health Gauge
+Temperature bar that guides the player's health.
+ - Heat Bar: Right Bar. Fills up in a gradient when under the influence of the heat.
+ - Cold Bar: Left Bar. Fills up in a gradient when under the influence of the cold.
+ - Temperature Status: When the player is under the influence of Heat or Cold, the temperature gauge fills with the respective element, gradually filling until it lights up strongly indicating that the player must immediate vacate from the location that they are in to cool down or heat back up (from cold or heat states respectively).
+
+If the player does not leave in time, their screen immediately fades to black and the character dies from frostbite or heatstroke.
+
+Image Example. Current Temperature Status 70% full under the influence of the Heat. Once the meter fills to 100%, the player will experience quick vignette flashes to indicate that they are dying, before succumbing to the temperature.
+
+## 6. Pressure Pads
+Pressure pads using weight activation to activate other elements (e.g. gate open).
+
+## 7. Surface Vents
+Surface vents that create an updraft when affected by Red Beam and deactivate when affected by Blue Beam.
+
+## 8. Water System
+Water stream that can be interacted directly with the Blue Beam.
+ - When fired at the water, large chunks of ice form at the surface, allowing the players to stand on them to traverse the stream.
+ - These chunks of ice can be fired upon by the Red Beam, slowly melting them back into the stream.
+
+## 9. Snowballs
+Snowballs and other boulder-like objects that can be built up to size with the Blue Beam and decreased in size with the Red Beam.
+
+## 10. Ice Building
+Bridges that can be built using the Blue Beam to create an icy path.
+
+## 11. Burning Through Objects
+Burn holes using the Red Beam in marked areas, and seal them up with the Blue Beam.
+
+## 12. Interacting with Objects
+Some interactables (e.g computer controls) start off in the cold state and need to be heated up with the Red Beam in order to operate.
+
+## 13. Position Locking
+Some interactables need to be frozen cold with the Blue Beam to pause their spatial position.
+
+## 14. Beamgun Barrel Indicator
+Visual effect on weapon’s barrel to indicate what mode is currently selected for the Beam Gun.
+
+https://i.gyazo.com/7c2694dfd592ba4fb35c15275b1ad144.mp4
+
+Image and video. Final VFX of the cold and heat versions of weapon VFX.
+
+Image. Example of the visual effect and weapon with a similar effect on the end of the weapon’s barrel.
+
+## 15. Hot Springs
+Hot springs that have steaming hot water, using the Cold beam does nothing initially. You need to illuminate the space with Cold crystals to reduce the temperature, to then use the Cold beam to create ice platforms.
