@@ -92,3 +92,33 @@ Image. Example of the visual effect and weapon with a similar effect on the end 
 
 ## 15. Hot Springs
 Hot springs that have steaming hot water, using the Cold beam does nothing initially. You need to illuminate the space with Cold crystals to reduce the temperature, to then use the Cold beam to create ice platforms.
+
+
+# Game Options
+## Graphics Settings
+ - Screen Resolution
+ - Texture Quality
+ - Graphics Quality Presets
+ - Fullscreen
+ - Refresh Rate
+
+## Sound Setting
+ - Master Volume
+ - Sound Effects
+
+## Music
+ - Controls
+ - Custom Key Bindings
+ - Controller Support (shows image of GamePad controller support)
+
+# Player Behaviours to Avoid/Encourage
+
+## Encouraged
+ - Exploration.
+ - Self-made puzzle solutions.
+ - Satisfaction after beating puzzle checkpoints, or circumventing them altogether.
+
+## Discouraged
+ - Puzzles that are consistently bound to a single solution.
+ - Lack of desire to explore mechanics and level.
+ - Puzzle solutions that feel overly forced.
