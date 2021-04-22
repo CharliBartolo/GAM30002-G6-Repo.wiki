@@ -88,7 +88,9 @@ https://i.gyazo.com/7c2694dfd592ba4fb35c15275b1ad144.mp4
 
 Image and video. Final VFX of the cold and heat versions of weapon VFX.
 
-Image. Example of the visual effect and weapon with a similar effect on the end of the weapon’s barrel.
+https://i.gyazo.com/854d24b8d2c83f99fd03bf7a2a3ea440.mp4
+
+Image. Example of the cold visual effect and weapon firing.
 
 ## 15. Hot Springs
 Hot springs that have steaming hot water, using the Cold beam does nothing initially. You need to illuminate the space with Cold crystals to reduce the temperature, to then use the Cold beam to create ice platforms.
