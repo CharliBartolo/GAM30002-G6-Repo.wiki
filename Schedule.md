@@ -1,5 +1,5 @@
 # Tasks
-## 1.
+### 1.
 Tasks were controlled in large part by the producer and lead programmer. The producer ensured that all tasks were present for each stage of production with detailed descriptions and checkpoints to reach before signing off in a review stage, then marked as complete. The lead programmer ensured that the SWE students engaged with their tasks and helped where applicable in completing tasks on scheduled time. All tasks were drafted in team meetings lead by the producer and were later scribed onto the Game Design Document before being written up on the Trello board: GAM30002 Alpha Build.
 
 ### 2.
