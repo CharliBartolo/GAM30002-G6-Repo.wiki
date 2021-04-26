@@ -11,7 +11,8 @@ First-person perspective puzzle platformer game.
 
 
 # Platform
-The game is designed for play on PC with full mouse & keyboard and controller support.
+The game is designed for play on PC with full mouse & keyboard and controller support. From the initial concept, it was clear that mobile and web page supported systems would not be able to capture the large puzzle spaces due to small screen resolutions and colour diversity. Although mobile games have become increasingly more complex over the years, with new AAA releases such as Genshin Impact and Wild Rift, the games need a lengthy schedule for allowing player feedback and testing to integrate easy-to-use controls and menu systems. Due to time restrictions over the year, this option for going into mobile game development for the game is not possible. Furthermore, using Unity to design the game for PC allows the game to have controller support easily added as Unity provides an easy avenue of integrating controller support.
+
 
 
 # Target Audience
