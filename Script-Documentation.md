@@ -1,9 +1,10 @@
 # Script Documentation
 ## InteractableBase
 The base class for any and all interactable objects. Provides abstract functionality for player-object interactions via the Interact key (currently E).
-###Variables
-* None, it's an abstract class.
-###Functions
+### Variables
+None, it's an abstract class.
+
+### Functions
 * InteractionType pInteractionType - Property that returns the InteractionType of the object using this script. Can be either Carry, RotateOnly, or Use. Carry is used by objects that can be picked up, moved, and thrown around in front of the character (i.e. Amnesia, Half Life 2). RotateOnly is used by objects that are aimable, such as Spotlights. Use is used by objects that only require a single interaction event, such as button pushes, item using etc.
 * PlayerFPControls pPlayerFPControls - Property that returns the PlayerFPControls script passed in by OnInteractEnter. Only used when object requires constant interaction / input beyond a single button press, but otherwise accesses all player's inputs as required.
 * void OnInteractEnter - Runs on the first frame the player interacts with the object. Takes the players input script as a reference to be stored, if required.
