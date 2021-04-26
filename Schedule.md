@@ -11,7 +11,7 @@
 Sprint 01 had the objective of creating a demo scene for the intention of demonstrating the game’s visual aesthetic, core gameplay mechanics and theme to the composers in a pitch presentation. The core tasks to be completed can be seen in the Minimal Viable Product - Demo Room Trello task. This sprint was started 12th April and concluded 21st April.
 
 ## 2. Sprint 02
-Sprint 02 had the objective of creating the tutorial space from a purely functional perspective. Visual polish was not required, rather was an added bonus. The tutorial space has three rooms, an introductory room for the player to engage with the Beamgun for the first time, then two further rooms that allow the player to use both functions of the game; blue and red beams. This sprint started 23rd April and concludes on 30th April/7th May.
+Sprint 02 had the objective of creating the tutorial space from a purely functional perspective. Visual polish was not required, rather was an added bonus. The tutorial space has three rooms, an introductory room for the player to engage with the Beamgun for the first time, then two further rooms that allow the player to use both functions of the game; blue and red beams. This sprint started 23rd April and concluded on 30th April/7th May.
 
 # Deliverables
 
