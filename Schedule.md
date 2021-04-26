@@ -1,9 +1,12 @@
 # Tasks
-## 1. Tasks were controlled in large part by the producer and lead programmer. The producer ensured that all tasks were present for each stage of production with detailed descriptions and checkpoints to reach before signing off in a review stage, then marked as complete. The lead programmer ensured that the SWE students engaged with their tasks and helped where applicable in completing tasks on scheduled time. All tasks were drafted in team meetings lead by the producer and were later scribed onto the Game Design Document before being written up on the Trello board: GAM30002 Alpha Build.
+## 1.
+Tasks were controlled in large part by the producer and lead programmer. The producer ensured that all tasks were present for each stage of production with detailed descriptions and checkpoints to reach before signing off in a review stage, then marked as complete. The lead programmer ensured that the SWE students engaged with their tasks and helped where applicable in completing tasks on scheduled time. All tasks were drafted in team meetings lead by the producer and were later scribed onto the Game Design Document before being written up on the Trello board: GAM30002 Alpha Build.
 
-## 2. Tasks were organised into seven categories: Backlog, To Do/Current Milestone, Doing, Review, Bug Fixing, Done and Binned. All members were able to engage with tasks that they needed to sign up for, and were responsible in ensuring that their Trello cards were up to date with the current status of the engaged task.
+## 2.
+Tasks were organised into seven categories: Backlog, To Do/Current Milestone, Doing, Review, Bug Fixing, Done and Binned. All members were able to engage with tasks that they needed to sign up for, and were responsible in ensuring that their Trello cards were up to date with the current status of the engaged task.
 
-## 3. The image below is a screenshot of the outlined tasks as of 26th April 12:30pm.
+## 3.
+The image below is a screenshot of the outlined tasks as of 26th April 12:30pm.
 ![](https://i.imgur.com/h7FcEkM.jpg)
 
 # Milestones
