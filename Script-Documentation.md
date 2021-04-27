@@ -10,6 +10,7 @@ None, it's an abstract class.
 * void OnInteractEnter - Runs on the first frame the player interacts with the object. Takes the players input script as a reference to be stored, if required.
 * void OnInteracting - Runs every frame the player is still interacting with the object. Right now, this is determined by a held Interact input (e.g. holding E to rotate a spotlight)
 * void OnInteractExit - Runs on the last frame the player interacts with the object.
+
 ## TemperatureStateBase.cs
 The script responsible for temperature calculations and determining which behaviour other objects should perform based on temperature. Most objects with temperature dependent behaviours inherit from this script.
 ### Variables
@@ -30,4 +31,28 @@ The script responsible for temperature calculations and determining which behavi
 * void PowerDownToNeutral - Slowly returns currentTemp to tempNeutral if it is ever above or below that value. Rate of change is affected by variable powerDownRateInSeconds.
 * void ChangeTemperature - Adds whatever value is passed as a parameter to currentTemp, then runs TemperatureClamp to keep the value in bounds.
 * void SetTemperature - Sets currentTemp to the parameter value, then runs TemperatureClamp to keep the value in bounds.
-## Crystal Behaviour
+
+## CrystalBehaviour.cs
+## PlayerController.cs
+### Variables
+* enum PlayerState
+* PlayerState playerControlState
+* bool _useRigidBody
+* List<string> playerInventory
+* RayCastShootComplete raygunScript
+* PlayerFPControls controls
+* float movementSpeed
+* float interactRange
+* bool isGravityEnabled
+* bool isGunEnabled
+* bool isGrounded
+* Vector3 playerVelocity
+* Camera playerCam
+* Vector2 mouseSensitivity
+* Vector2 mouseSmoothing
+* Vector2 _mouseAbsolute
+* Vector2 _mouseSmooth
+* Rigidbody playerRB
+* Transform groundChecker
+* InteractableBase currentInteractingObject
+### Functions
