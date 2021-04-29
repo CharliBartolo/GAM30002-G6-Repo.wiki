@@ -32,6 +32,22 @@ The script responsible for temperature calculations and determining which behavi
 * void SetTemperature - Sets currentTemp to the parameter value, then runs TemperatureClamp to keep the value in bounds.
 
 # CrystalBehaviour.cs
+## Variables
+* Collider crystalTemperatureArea - Used as a trigger area, defining the boundary of temperature effects. Entering the boundary means being afflicted by heat + low gravity, or cold + slippery surface.
+* Physicmaterial icyPhysicMaterial - The PhysicMaterial to apply to objects when the crystal is cold and they're within its bounds.
+* Light areaLight - The light used for volumetric lighting, giving a visual representation to the AoE boundary.
+* List<GameObject> objectsInTempArea - A list of all objects currently considered in the AoE boundary.
+* float temperatureValueToEmit - The Hot / Cold value to apply to objects every frame when the crystal is powered up and objects are in range.
+* bool canBePowered- Determines if the crystal is capable of being powered on. True = can be powered up, false = unable to be powered up, remains in neutral. 
+## Functions
+* void PerformTemperatureBehaviour - Determines effect to apply to objects in area based on current state. If it canBePowered, performs a different behaviour based on current TempState. If hot or cold, ApplyTemperatureToOtherObjects. If hot, SpreadLowGravToArea, and if cold, SpreadIceToArea.
+* void OnTriggerEnter - Runs when an object enters the Temperature Area. If the object hasn't already been entered into the list of game objects in the affectable area, add it.
+* void OnTriggerExit - Runs when an object exits the Temperature Area. Remove the object from the list of game objects in the affectable area.
+* void ApplyTemperatureToOtherObjects - Applies the temperatureValueToEmit on all objects within range, so long as they are capable of being affected by temperature.
+* void SpreadLowGravToArea - Applies a constant upward force to physics objects in the area.
+* void SpreadIceToArea - Applies a slippery physic material to physics objects in the area.
+
+
 # PlayerController.cs
 ## Variables
 * enum PlayerState - Used to determine Player's Control State. Possible values are ControlsDisabled (No movement or input possible), MoveAndLook (full controls), and MoveOnly (Player can move but cannot turn the camera).
