@@ -20,6 +20,16 @@ Inherits from InteractableBase.cs
 * InteractionType pInteractionType - Get-and-Set property that uses interactionType.
 * PlayerFPControls pPlayerFPControls - Get-and-Set property that uses playerControls.
 
+# DeathEffect.cs
+The script responsible for the death vignette upon being frozen over / overheated.
+## Variables
+* Image Fade - The image to gradually overlay on the screen upon death.
+* TemperatureStateBase crntTemp - The player's current temp state, to see if the player's died.
+## Functions
+* void Start - Sets the image alpha to zero so the vignette is not visible for the player until death.
+* void Update - Runs DeathFade every frame to check if the player has died.
+* void DeathFade - Checks the player's temperature state. If the player is overheating or freezing, fade in the vignette and change the colour of it as appropriate (white-blue for freeze, orage-red for overheat).
+
 # TemperatureStateBase.cs
 The script responsible for temperature calculations and determining which behaviour other objects should perform based on temperature. Most objects with temperature dependent behaviours inherit from this script.
 ## Variables
