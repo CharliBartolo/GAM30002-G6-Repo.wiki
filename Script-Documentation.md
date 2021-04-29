@@ -35,24 +35,36 @@ The script responsible for temperature calculations and determining which behavi
 ## CrystalBehaviour.cs
 ## PlayerController.cs
 ### Variables
-* enum PlayerState
-* PlayerState playerControlState
-* bool _useRigidBody
-* List<string> playerInventory
-* RayCastShootComplete raygunScript
-* PlayerFPControls controls
-* float movementSpeed
-* float interactRange
-* bool isGravityEnabled
-* bool isGunEnabled
-* bool isGrounded
-* Vector3 playerVelocity
-* Camera playerCam
-* Vector2 mouseSensitivity
-* Vector2 mouseSmoothing
-* Vector2 _mouseAbsolute
-* Vector2 _mouseSmooth
-* Rigidbody playerRB
-* Transform groundChecker
-* InteractableBase currentInteractingObject
+* enum PlayerState - Used to determine Player's Control State. Possible values are ControlsDisabled (No movement or input possible), MoveAndLook (full controls), and MoveOnly (Player can move but cannot turn the camera).
+* PlayerState playerControlState - Uses the above enum to store the player's current state.
+* List<string> playerInventory - Contains a list of "objects" the player contains and can use contextually when interacting with certain objects. For example, the player must hold a "Raygun" in order for it to be visible and fired.
+* RayCastShootComplete raygunScript - Script reference attached to the raygun object. Mainly used for changing gun visibility and binding controls to player input.
+* PlayerFPControls controls - A reference to the InputActions object that holds all the player's possible actions, and potential button bindings for each action.
+* float movementSpeed - Simple value that dictates how much force the player moves with.
+* float interactRange - The range that the player can perform interactions from.
+* bool isGunEnabled - Indicates if the gun is equipped and usable. True = held and usable, false = unequipped and unusable.
+* bool isGrounded - Indicates if the player is on the ground or not. True = on the ground, false = airborne.
+* Camera playerCam - Holds a reference to the player camera object.
+* Vector2 mouseSensitivity - How sensitive the mouse input should be. X - horizontal, Y - vertical, higher values = more sensitive.
+* Vector2 mouseSmoothing - How smoothed out should the input be. Same as mouseSensitivity, X and Y for horizontal and vertical, higher values = more smoothed out.
+* Vector2 _mouseAbsolute - Dictates the current camera orientation.
+* Vector2 _mouseSmooth - Dicates how far the camera will turn in the next frame.
+* Rigidbody playerRB - A reference to the player's rigidbody component. Used for movement, and all physics interactions.
+* Transform groundChecker - The transform to aim a spherecast at for checking if the player is on the ground.
+* InteractableBase currentInteractingObject - A reference to the object the player is currently interacting with. 
 ### Functions
+* void Awake - Unity function, runs on game start, initialises controls, and locks the cursor to the window
+* void Update - Runs every frame, checks the player state and adjusts controls accordingly.
+* void MovePlayer - Adds force to the player in the direction given. By default, direction is indicated by player's movement keys, in our case WASD and the left analog stick.
+* void Jump - Checks if the player's grounded. If they are, add an upward force.
+* void SetShootingEnabled - Used to set gun's state. True = gun is held and usable, false = gun is hidden and unusable.
+* void Interact - Used for player - object interactions. Starts with a raycast from the camera position in the direction the camera is facing. If it hits an object considered Interactable, that object is added to the player's current interacting object. From there, the scripted interaction on the object is run, and player control scheme is changed based on the type of interactable.
+* void ExitInteract - Runs on the last frame of player - object interaction. If there is an object currently being interacted with, re-enable controls if the object interaction required a change in controls, run the object's OnInteractExit(), and set currentInteractingObject to null to prevent further interaction.
+* Vector2 MouseSmooth - Responsible for mouse input smoothing. Take the mouse delta (the change in mouse position since the last frame), scale based on mouseSensitivity and mouseSmoothing variables, and Lerp mouse movement over time with the mouse delta. Returns_mouseSmooth.
+* void ResetMouse - Removes saved movement from smoothing that would apply to mouse looking.
+* void MouseClamp - Clamps the possible camera orientations (controlled by the mouse) so that it cannot exceed those limits.
+* void MouseLook - Responsible for looking around with the mouse. Sets _mouseAbsolute based on MouseSmooth(), clamps the mouse values, then orients the character and camera based on the result.
+* void GroundedCheck - Checks if the player is grounded, and sets isGrounded based on the result. Performs CheckSphere() at the groundChecker position (by default positioned at the player's feet) to determine if a physics object is close enough to be considered grounded.
+* void LockCursor - Locks the cursor to the game window and hides it.
+* void UnlockCursor - Unlocks the cursor and makes it visible.
+* void OnGUI - Used for debugging purposes right now, lists the player inventory in the top left of the screen.
