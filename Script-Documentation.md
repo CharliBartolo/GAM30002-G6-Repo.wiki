@@ -1,17 +1,16 @@
-# Script Documentation
-## InteractableBase
+# InteractableBase
 The base class for any and all interactable objects. Provides abstract functionality for player-object interactions via the Interact key (currently E).
-### Variables
+## Variables
 None, it's an abstract class.
 
-### Functions
+## Functions
 * InteractionType pInteractionType - Property that returns the InteractionType of the object using this script. Can be either Carry, RotateOnly, or Use. Carry is used by objects that can be picked up, moved, and thrown around in front of the character (i.e. Amnesia, Half Life 2). RotateOnly is used by objects that are aimable, such as Spotlights. Use is used by objects that only require a single interaction event, such as button pushes, item using etc.
 * PlayerFPControls pPlayerFPControls - Property that returns the PlayerFPControls script passed in by OnInteractEnter. Only used when object requires constant interaction / input beyond a single button press, but otherwise accesses all player's inputs as required.
 * void OnInteractEnter - Runs on the first frame the player interacts with the object. Takes the players input script as a reference to be stored, if required.
 * void OnInteracting - Runs every frame the player is still interacting with the object. Right now, this is determined by a held Interact input (e.g. holding E to rotate a spotlight)
 * void OnInteractExit - Runs on the last frame the player interacts with the object.
 
-## TemperatureStateBase.cs
+# TemperatureStateBase.cs
 The script responsible for temperature calculations and determining which behaviour other objects should perform based on temperature. Most objects with temperature dependent behaviours inherit from this script.
 ### Variables
 * Enum Tempstate - Has three possible states (Hot, Cold and Neutral).
@@ -25,16 +24,16 @@ The script responsible for temperature calculations and determining which behavi
 * float tempMin - The minimum possible value for temperature, at which point the object will become Cold.
 * float tempMax - The maximum possible value for temperature, at which point the object will become Hot.
 * float tempNeutral- The neutral value for temperature, where the object will return to Neutral if it was Hot or Cold.
-### Functions
+## Functions
 * void Update - A Unity-specific function that runs every frame. Runs TemperatureClamp() to keep currentTemp in range, then determines which TempState the object should be in based on current temperature. Then checks if it should power down over time, and finally runs PerformTemperatureBehaviour, passing the currentTempState as the value.
 * void TemperatureClamp - Clamps currentTemp so that it can only ever be a value between tempMin and tempMax, and is corrected if it goes out of bounds.
 * void PowerDownToNeutral - Slowly returns currentTemp to tempNeutral if it is ever above or below that value. Rate of change is affected by variable powerDownRateInSeconds.
 * void ChangeTemperature - Adds whatever value is passed as a parameter to currentTemp, then runs TemperatureClamp to keep the value in bounds.
 * void SetTemperature - Sets currentTemp to the parameter value, then runs TemperatureClamp to keep the value in bounds.
 
-## CrystalBehaviour.cs
-## PlayerController.cs
-### Variables
+# CrystalBehaviour.cs
+# PlayerController.cs
+## Variables
 * enum PlayerState - Used to determine Player's Control State. Possible values are ControlsDisabled (No movement or input possible), MoveAndLook (full controls), and MoveOnly (Player can move but cannot turn the camera).
 * PlayerState playerControlState - Uses the above enum to store the player's current state.
 * List<string> playerInventory - Contains a list of "objects" the player contains and can use contextually when interacting with certain objects. For example, the player must hold a "Raygun" in order for it to be visible and fired.
@@ -52,7 +51,7 @@ The script responsible for temperature calculations and determining which behavi
 * Rigidbody playerRB - A reference to the player's rigidbody component. Used for movement, and all physics interactions.
 * Transform groundChecker - The transform to aim a spherecast at for checking if the player is on the ground.
 * InteractableBase currentInteractingObject - A reference to the object the player is currently interacting with. 
-### Functions
+## Functions
 * void Awake - Unity function, runs on game start, initialises controls, and locks the cursor to the window
 * void Update - Runs every frame, checks the player state and adjusts controls accordingly.
 * void MovePlayer - Adds force to the player in the direction given. By default, direction is indicated by player's movement keys, in our case WASD and the left analog stick.
