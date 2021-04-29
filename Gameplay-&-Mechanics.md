@@ -11,6 +11,9 @@ Players use a temperature manipulating beam gun that fires in two modes, freezin
 Level spaces will be rather large and open, with puzzles blocking players from reaching the exit of each level. Manipulating the environment with the beam gun will allow players to freely choose how to approach the puzzle with their own solution.
 
 # Mechanics
+The list of mechanics below are in a state of progress. For the purposes of listing all mechanics that can be reviewed, all currently designed mechanics are listed. They are all subject to change and will be short listed towards the Alpha build release.
+
+
 ## 1. Beamgun
 Beam gun that has two modes:
  - Blue Beam: Fire cold blue laser beam that triggers COLD effect.
