@@ -1,8 +1,7 @@
-# InteractableBase
+# InteractableBase.cs
 The base class for any and all interactable objects. Provides abstract functionality for player-object interactions via the Interact key (currently E).
 ## Variables
 None, it's an abstract class.
-
 ## Functions
 * InteractionType pInteractionType - Property that returns the InteractionType of the object using this script. Can be either Carry, RotateOnly, or Use. Carry is used by objects that can be picked up, moved, and thrown around in front of the character (i.e. Amnesia, Half Life 2). RotateOnly is used by objects that are aimable, such as Spotlights. Use is used by objects that only require a single interaction event, such as button pushes, item using etc.
 * PlayerFPControls pPlayerFPControls - Property that returns the PlayerFPControls script passed in by OnInteractEnter. Only used when object requires constant interaction / input beyond a single button press, but otherwise accesses all player's inputs as required.
@@ -10,9 +9,20 @@ None, it's an abstract class.
 * void OnInteracting - Runs every frame the player is still interacting with the object. Right now, this is determined by a held Interact input (e.g. holding E to rotate a spotlight)
 * void OnInteractExit - Runs on the last frame the player interacts with the object.
 
+# CollectInteractable.cs
+Inherits from InteractableBase.cs
+## Variables
+* string itemName - The name of the item, which will be entered into the player's inventory upon interaction
+* InteractionType interactionType - The type of interaction this object will implement, in this case Use
+* PlayerFPControls playerControls - Reference to the player's InputActions object.
+## Functions
+* OnInteractExit - As is, just Destroys the gameObject after interaction is complete.
+* InteractionType pInteractionType - Get-and-Set property that uses interactionType.
+* PlayerFPControls pPlayerFPControls - Get-and-Set property that uses playerControls.
+
 # TemperatureStateBase.cs
 The script responsible for temperature calculations and determining which behaviour other objects should perform based on temperature. Most objects with temperature dependent behaviours inherit from this script.
-### Variables
+## Variables
 * Enum Tempstate - Has three possible states (Hot, Cold and Neutral).
 * Enum TempStatesAllowed - Has 4 possible states (HotAndCold, OnlyHot, OnlyCold and Only Neutral) which are used to restrict state changes.
 * bool debugEnabled - If enabled, prints debug lines to console.
