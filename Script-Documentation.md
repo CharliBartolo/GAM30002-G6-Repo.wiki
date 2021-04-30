@@ -68,7 +68,7 @@ The script responsible for temperature calculations and determining which behavi
 * void SpreadIceToArea - Applies a slippery physic material to physics objects in the area.
 
 
-# PlayerController.cs
+# PlayerController.cs ***Needs updating***
 ## Variables
 * enum PlayerState - Used to determine Player's Control State. Possible values are ControlsDisabled (No movement or input possible), MoveAndLook (full controls), and MoveOnly (Player can move but cannot turn the camera).
 * PlayerState playerControlState - Uses the above enum to store the player's current state.
