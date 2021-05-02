@@ -3,6 +3,8 @@
 
  - Tasks were organised into seven categories: Backlog, To Do/Current Milestone, Doing, Review, Bug Fixing, Done and Binned. All members were able to engage with tasks that they needed to sign up for, and were responsible in ensuring that their Trello cards were up to date with the current status of the engaged task.
 
+- Tasks are labelled by colour and member names to ensure the team knows the field that each task has been assigned to, and which individuals are working on their assigned tasks.
+
  - The image below is a screenshot of the outlined tasks as of 2nd May 11:40am.
 ![](https://i.imgur.com/jJ9FLVq.jpg)
 
