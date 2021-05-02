@@ -1,13 +1,13 @@
 # Story and Narrative
-## Beginning
+### Beginning
  - Player finds research facility (via falling through the ground while exploring)
  - Player finds guntool and needs to find how to use it
  - Player interacts with a research log or something to understand the weapon
-## Middle
+### Middle
  - Player completes puzzles using guntool to escape
  - Research facility and cavern is deteriorating, making things fall down that you need to burn or freeze to build paths to complete puzzles.
  - Player finds more research logs scattered around from the explosion.
-## End
+### End
 Player gets out
 Ending options
  - Player drops weapon as makes the final jump to freedom
