@@ -1,5 +1,6 @@
 # Group 6
 - Charli Bartolo - Lead Programmer.
+- Aidan Black - Composer
 - Rayner Brandon - Creative Director, Programmer.
 - Charadey Kong - Programmer.
 - Elliot Murphy - Writer, Audio Designer.
@@ -7,7 +8,6 @@
 - Matt Smith - Environment & Prop Artist, Programmer (Assistant).
 - Lachlan Thomson - Environment Artist, Mechanics & Level Designer, Producer, Technical Artist.
 - Jason Tong - Programmer.
-- Aidan Black - Composer
 
 ## Roles Breakdown
 ### Creative Director
