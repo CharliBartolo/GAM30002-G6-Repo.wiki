@@ -29,7 +29,7 @@ The Camera will have some slight wobbles to affect the weight and mass of the pl
 Players will observe the environment to check what can be interacted with and attempt figuring out the next steps to a puzzle.
 Players will also need to figure out HOW to interact with those objects in order to progress.
 
-#Look and Feel
+# Look and Feel
 A combination of saturated and desaturated colours are used to embrace the focus of warm and cold elements. A toon-shader will be applied as the post processing to give a unique artistic style on the visual elements of the game.
 Players will freely explore the space with the use of a first-person perspective character, with the expectation that players find fun ways to overcome the obstacles presented in each level.
 
