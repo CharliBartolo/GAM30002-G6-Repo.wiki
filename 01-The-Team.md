@@ -7,7 +7,7 @@
 - Matt Smith - Environment & Prop Artist, Programmer (Assistant).
 - Lachlan Thomson - Environment Artist, Mechanics & Level Designer, Producer, Technical Artist.
 - Jason Tong - Programmer.
-- Aidan - Composer
+- Aidan Black - Composer
 
 ## Roles Breakdown
 ### Creative Director
