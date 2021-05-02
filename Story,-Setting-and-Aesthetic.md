@@ -1,19 +1,19 @@
 # Story and Narrative
-## Beginning:
+## Beginning
  - Player finds research facility (via falling through the ground while exploring)
  - Player finds guntool and needs to find how to use it
  - Player interacts with a research log or something to understand the weapon
-## Middle:
+## Middle
  - Player completes puzzles using guntool to escape
  - Research facility and cavern is deteriorating, making things fall down that you need to burn or freeze to build paths to complete puzzles.
  - Player finds more research logs scattered around from the explosion.
-## End:
+## End
 Player gets out
-Ending options:
+Ending options
  - Player drops weapon as makes the final jump to freedom
  - Player keeps the gun, does a cool western style gun flick into a holster and walks away into the distance
  
-# Crystal Lore:
+# Crystal Lore
 A million years ago a giant black crystal meteorite crashed to the Earth. Upon crashing, the meteor broke into parts, leaving shards as crash debris throughout the trailing area.
 Ancient Aliens, intrigued by its unstable energy signature, arrived to investigate and mine the crystal. After time and research into crystal powered tech the operation went horribly wrong. The crystal exploded and the Aliens suffered fatally. 
 Remnants of advanced Alien tech can be found in and around the now decaying ruins of the facility and the crystal meteor is destroyed; shattered and broken, its remains are littered throughout the area, capable of being in powerful states of volatile red heat, creating vents of updrafts; a sapping blue freeze, creating sub-zero surfaces; and neutral shards that can be influenced by other nearby crystals. 
@@ -29,7 +29,7 @@ Remnants of advanced Alien tech can be found in and around the now decaying ruin
  - Geometric
  - Bevels and hard edges
 
-# Locations: 
+# Locations
 Most alien area is the core, gets more sparse as you go, place is old and some parts broken.
 Meteorite core location: Is the biggest Research Area.
 Tunnels: Branching out and connecting other locations, some lead to dead ends, others have 2 paths that connect to it or something. Tunnels have paths of ground and structures that break easily.
@@ -37,7 +37,7 @@ Research areas: (Labs, computers and servers, experiments with crystals and tech
 Mining areas: (Big tech and machinery for mining crystals and transporting them, small labs, broken down). Can possibly be used to introduce hot area (lava broke through to a section or something).
 Checkpoints: insert alien word for ‘particle reconstructor’ located at points along the way.
 
-#Machinery:
+#Machinery
 Doors & Bulkheads: Need to be powered to turn on/open, maybe frozen over or melted?
 Alien Tech: Computers that are used to operate a machine (Turn on a machine? Turn on a laser? Contain logs? etc)
 Machinery (Non-crystal powered): Alien machinery such as mining equipment, industrial movers and such. Heavy metal tech. Malfunctioning when operational, hazardous.
