@@ -2,7 +2,7 @@
 The base class for any and all interactable objects. Provides abstract functionality for player-object interactions via the Interact key (currently E).
 ## Variables
 None, it's an abstract class.
-## Functions
+### Functions
 * InteractionType pInteractionType - Property that returns the InteractionType of the object using this script. Can be either Carry, RotateOnly, or Use. Carry is used by objects that can be picked up, moved, and thrown around in front of the character (i.e. Amnesia, Half Life 2). RotateOnly is used by objects that are aimable, such as Spotlights. Use is used by objects that only require a single interaction event, such as button pushes, item using etc.
 * PlayerFPControls pPlayerFPControls - Property that returns the PlayerFPControls script passed in by OnInteractEnter. Only used when object requires constant interaction / input beyond a single button press, but otherwise accesses all player's inputs as required.
 * void OnInteractEnter - Runs on the first frame the player interacts with the object. Takes the players input script as a reference to be stored, if required.
@@ -15,7 +15,7 @@ Inherits from InteractableBase.cs
 * string itemName - The name of the item, which will be entered into the player's inventory upon interaction
 * InteractionType interactionType - The type of interaction this object will implement, in this case Use
 * PlayerFPControls playerControls - Reference to the player's InputActions object.
-## Functions
+### Functions
 * OnInteractExit - As is, just Destroys the gameObject after interaction is complete.
 * InteractionType pInteractionType - Get-and-Set property that uses interactionType.
 * PlayerFPControls pPlayerFPControls - Get-and-Set property that uses playerControls.
@@ -25,14 +25,14 @@ The script responsible for the death vignette upon being frozen over / overheate
 ## Variables
 * Image Fade - The image to gradually overlay on the screen upon death.
 * TemperatureStateBase crntTemp - The player's current temp state, to see if the player's died.
-## Functions
+### Functions
 * void Start - Sets the image alpha to zero so the vignette is not visible for the player until death.
 * void Update - Runs DeathFade every frame to check if the player has died.
 * void DeathFade - Checks the player's temperature state. If the player is overheating or freezing, fade in the vignette and change the colour of it as appropriate (white-blue for freeze, orage-red for overheat).
 
 # TemperatureStateBase.cs
 The script responsible for temperature calculations and determining which behaviour other objects should perform based on temperature. Most objects with temperature dependent behaviours inherit from this script.
-## Variables
+### Variables
 * Enum Tempstate - Has three possible states (Hot, Cold and Neutral).
 * Enum TempStatesAllowed - Has 4 possible states (HotAndCold, OnlyHot, OnlyCold and Only Neutral) which are used to restrict state changes.
 * bool debugEnabled - If enabled, prints debug lines to console.
@@ -44,7 +44,7 @@ The script responsible for temperature calculations and determining which behavi
 * float tempMin - The minimum possible value for temperature, at which point the object will become Cold.
 * float tempMax - The maximum possible value for temperature, at which point the object will become Hot.
 * float tempNeutral- The neutral value for temperature, where the object will return to Neutral if it was Hot or Cold.
-## Functions
+### Functions
 * void Update - A Unity-specific function that runs every frame. Runs TemperatureClamp() to keep currentTemp in range, then determines which TempState the object should be in based on current temperature. Then checks if it should power down over time, and finally runs PerformTemperatureBehaviour, passing the currentTempState as the value.
 * void TemperatureClamp - Clamps currentTemp so that it can only ever be a value between tempMin and tempMax, and is corrected if it goes out of bounds.
 * void PowerDownToNeutral - Slowly returns currentTemp to tempNeutral if it is ever above or below that value. Rate of change is affected by variable powerDownRateInSeconds.
@@ -52,14 +52,14 @@ The script responsible for temperature calculations and determining which behavi
 * void SetTemperature - Sets currentTemp to the parameter value, then runs TemperatureClamp to keep the value in bounds.
 
 # CrystalBehaviour.cs
-## Variables
+### Variables
 * Collider crystalTemperatureArea - Used as a trigger area, defining the boundary of temperature effects. Entering the boundary means being afflicted by heat + low gravity, or cold + slippery surface.
 * Physicmaterial icyPhysicMaterial - The PhysicMaterial to apply to objects when the crystal is cold and they're within its bounds.
 * Light areaLight - The light used for volumetric lighting, giving a visual representation to the AoE boundary.
 * List<GameObject> objectsInTempArea - A list of all objects currently considered in the AoE boundary.
 * float temperatureValueToEmit - The Hot / Cold value to apply to objects every frame when the crystal is powered up and objects are in range.
 * bool canBePowered- Determines if the crystal is capable of being powered on. True = can be powered up, false = unable to be powered up, remains in neutral. 
-## Functions
+### Functions
 * void PerformTemperatureBehaviour - Determines effect to apply to objects in area based on current state. If it canBePowered, performs a different behaviour based on current TempState. If hot or cold, ApplyTemperatureToOtherObjects. If hot, SpreadLowGravToArea, and if cold, SpreadIceToArea.
 * void OnTriggerEnter - Runs when an object enters the Temperature Area. If the object hasn't already been entered into the list of game objects in the affectable area, add it.
 * void OnTriggerExit - Runs when an object exits the Temperature Area. Remove the object from the list of game objects in the affectable area.
@@ -70,7 +70,7 @@ The script responsible for temperature calculations and determining which behavi
 
 # PlayerController.cs ***Needs updating***
 Responsible for player controls and inputs, including raygun controls, movement, camera controls and interactions.
-## Variables
+### Variables
 * enum PlayerState - Used to determine Player's Control State. Possible values are ControlsDisabled (No movement or input possible), MoveAndLook (full controls), and MoveOnly (Player can move but cannot turn the camera).
 * PlayerState playerControlState - Uses the above enum to store the player's current state.
 * List<string> playerInventory - Contains a list of "objects" the player contains and can use contextually when interacting with certain objects. For example, the player must hold a "Raygun" in order for it to be visible and fired.
@@ -88,7 +88,7 @@ Responsible for player controls and inputs, including raygun controls, movement,
 * Rigidbody playerRB - A reference to the player's rigidbody component. Used for movement, and all physics interactions.
 * Transform groundChecker - The transform to aim a spherecast at for checking if the player is on the ground.
 * InteractableBase currentInteractingObject - A reference to the object the player is currently interacting with. 
-## Functions
+### Functions
 * void Awake - Unity function, runs on game start, initialises controls, and locks the cursor to the window
 * void Update - Runs every frame, checks the player state and adjusts controls accordingly.
 * void MovePlayer - Adds force to the player in the direction given. By default, direction is indicated by player's movement keys, in our case WASD and the left analog stick.
