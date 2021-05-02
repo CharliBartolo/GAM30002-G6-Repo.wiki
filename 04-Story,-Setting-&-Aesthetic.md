@@ -1,13 +1,13 @@
 # Story and Narrative
 ### Beginning
- - Player finds alien testing facility (via falling through the ground while exploring)
- - Player finds guntool and needs to find how to use it
- - Player interacts with a research log or something to understand the weapon
+ - Player finds alien testing facility (via falling through the ground while exploring).
+ - Player finds beamgun and needs to find how to use it.
+ - Player interacts with a research log or something to understand the weapon.
 
 ### Middle
- - Player completes puzzles using guntool to escape
+ - Player completes puzzles using beamgun to escape.
 Facility and cavern is deteriorating, making things fall down that you need to burn or freeze to build paths to complete puzzles.
- - Player finds more research logs scattered around from the aliens
+ - Player finds more research logs scattered around from the aliens.
 
 ### End
 Facility is collapsing on itself
