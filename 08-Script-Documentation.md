@@ -121,9 +121,19 @@ Responsible for player controls and inputs, including raygun controls, movement,
 * void OnGUI - Used for debugging purposes right now, lists the player inventory in the top left of the screen.
 
 # PlayerTemperature.cs
+Responsible for player-related temperature dependent behaviour, primarily returning to neutral, and updating the PlayerUI slider value with the current temperature
 ## Variables
+* float _valueChangeSpeed - Debug variable, used to test increment / decrement of temperature
+* float powerDownRateInSeconds- Inherited from TemperatureStateBase, default value of 15f means the player's temperature will return to neutral in a maximum of 15 seconds, assuming no outside temperature influence. 
 ## Functions
+* void ValueChange - Sets the value of the slider passed in to the current temperature.
 
 # PlayerUI.cs
+Responsible for the UI, particularly the slider that indicates how close the player is to being overwhelmed by heat / cold.
 ## Variables
+* Slider _sliderTemp  - The player's temperature gauge, as a Unity slider.
+* PlayerTemperature _playerTemp - Reference to the script that handles player's temperature
+* string _temp - Debug string, used to test UI updating based on area.
 ## Functions
+* void Update - Used to update the slider's value based on the current temperature in _playerTemp
+* LocationCheck - Debug function used to test hot / cold area, and value updating accordingly.
