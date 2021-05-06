@@ -137,3 +137,25 @@ Responsible for the UI, particularly the slider that indicates how close the pla
 ## Functions
 * void Update - Used to update the slider's value based on the current temperature in _playerTemp
 * LocationCheck - Debug function used to test hot / cold area, and value updating accordingly.
+
+# RayCastShootComplete.cs
+Responsible for the Raygun's behaviour, including firing, swapping beams, and each beam's effect on the environment.
+## Variables
+* float tempChange - The temperature value that the raygun adds / subtracts from whatever it hits.
+* float weaponRange - The maximum range of the raygun's beam.
+* float hitForce - The force to apply to objects hit by the raygun beam.
+* Transform gunEnd - Stores a reference to an empty object placed at the end of the raygun. Used for determining beam starting position.
+* Camera fpsCam - A reference to the player's camera.
+* GameObject spherecollider - Unused for the moment, would apply an area of effect for temperature at the hit position.
+* GameObject particleAtEnd_ice - Stores reference to particle emitter at end of gun. Enabled when gun is firing and in cold mode.
+* GameObject particleAtEnd_fire - Stores reference to particle emitter at end of gun. Enabled when gun is firing and in hot mode.
+* bool triggerHeld - Used to determine if the player is currently firing. True = Gun firing, False = gun is not firing.
+* LineRenderer laserLine - A reference to the LineRenderer object that gives us a visible ray when firing.
+* Material hotMaterial - The material to apply to the LineRenderer when the gun is in hot mode and firing.
+* Material coldMaterial - The material to apply to the LineRenderer when the gun is in cold mode and firing.
+* bool cold - Used to determine the current mode of the gun. True = Gun is in cold mode, False = Gun is in hot mode.
+## Functions
+* void Start - Unity default function, runs at game start. Gets components for laserLine and fpsCam from attached object.
+* void SwapBeam - Toggles the cold bool when the SwapBeam input is received from the player's inputs.
+* void FireBeam - Sets triggerHeld to true when Fire input is received, and sets triggerHeld to false if the Fire input is released.
+* void LateUpdate - Enables the raygun's beam, renderer, and behaviour code when triggerHeld is true. Otherwise, these are all disabled.
