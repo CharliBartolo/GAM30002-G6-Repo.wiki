@@ -5,7 +5,7 @@
 - Charadey Kong - Programmer.
 - Elliot Murphy - Writer, Audio Designer.
 - Michael Petty - Creative Director, Lead Designer.
-- Matt Smith - Environment & Prop Artist, Programmer (Assistant).
+- Matt Smith - Designer, Environment & Prop Artist, Programmer (Assistant), Technical Artist.
 - Lachlan Thomson - Environment Artist, Mechanics & Level Designer, Producer, Technical Artist.
 - Jason Tong - Programmer.
 
