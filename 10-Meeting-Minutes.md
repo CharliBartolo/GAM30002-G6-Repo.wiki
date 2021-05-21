@@ -4,39 +4,39 @@ Meeting minutes are recorded during each meeting session. These meetings include
 # Session minutes
 ### Week 9 - Friday 7th May
 
--Ice vfx looks good
--Hologram effect looks good
--Heat distortion is hard to see, but otherwise good blur effect
--Raygun script could instantiate and delete these effects at hit locations after lifetime
--HDR light stuff for reveal lighting, limitation of only one per mesh at this point
-    -Charli will try and help Matt with this, despite not knowing much about graphs
--Doors need to be remade for squarish design
--Removing frost / freeze, ice make slide, heat make rise
+- Ice vfx looks good
+- Hologram effect looks good
+- Heat distortion is hard to see, but otherwise good blur effect
+- Raygun script could instantiate and delete these effects at hit locations after lifetime
+- HDR light stuff for reveal lighting, limitation of only one per mesh at this point
+    ~ Charli will try and help Matt with this, despite not knowing much about graphs
+- Doors need to be remade for squarish design
+- Removing frost / freeze, ice make slide, heat make rise
 - Bunker info -AD224  Times: Wed 1-5pm, Fri 9am-1pm, available now (?)
 - Suggestion: Pieces of rock don't fall, sides of doors slide away, top goes up
--Shaun's diagram idea
+- Shaun's diagram idea
  
 - Gun itself cant effect environment, only crystals do
 - Small crystals can do very small AoE effect of heat/ cold
--For alpha, need a tutorial, some detail (i.e. not just boxes), couple levels, and playable.
--Change Request - Negative and positives for what? Problem or solution?
-    - Have a way to raise problems without solutions
-    - Explain current situation
-    - Needs work, particularly regarding meeting structure.
-    - Do you have a proposed solution?
+- For alpha, need a tutorial, some detail (i.e. not just boxes), couple levels, and playable.
+- Change Request - Negative and positives for what? Problem or solution?
+    ~ Have a way to raise problems without solutions
+    ~ Explain current situation
+    ~ Needs work, particularly regarding meeting structure.
+    ~ Do you have a proposed solution?
 - Having online meeting minutes accessible for everyone helps keep changes / updates transparent for everyone
--Music was very good!
+- Music was very good!
 - Very keen to see outcome
 - Rock music, depending on drums, change hit velocity / add reverb
 - Single platform can move up down or left right by shooting power station thing
 - Have one machine that controls a bunch of platforms, or different machines control individual platforms
--Just start by building one platform, one control station and see if that works
+- Just start by building one platform, one control station and see if that works
 - Use lights on platforms to indicate travel directions
 - Get the old stuff working, new stuff comes later
 - Once we have that, we can throw levels together and see what sticks
 - Matt wants to throw scripts and stuff together, will contact programming team and design team over weekend
 - Lights still problematic for one mesh
--Also Temperform is a name we can't use
+- Also Temperform is a name we can't use
 - Thermodynamics is an applicable word
 - Thermofrost?
 - GAM peer review = officially, review GAM members
@@ -45,12 +45,12 @@ Meeting minutes are recorded during each meeting session. These meetings include
 - Menu stuff is going okay, reticle has been left for a bit but is still mostly functional
 - Idea for ending from Elliot: Send out distress beacon, people come but also aliens!1!?
 - Journals: research logs, short and sweet ideally, lore stuff
-    ~Holopads, symbols,
-    ~Pause while reading notes / logs
-    ~Put stuff in chapter 4 of GDD
+    ~ Holopads, symbols,
+    ~ Pause while reading notes / logs
+    ~ Put stuff in chapter 4 of GDD
 - Get thematic sounds for game
-    ~Potentially consult Aiden for sound advice
-    ~Have Aiden playtest (if up for it)
+    ~ Potentially consult Aiden for sound advice
+    ~ Have Aiden playtest (if up for it)
 - Game due Week 13 (June 6th)
 
 
@@ -91,7 +91,7 @@ Room 3
 ### Week 10 - Friday 14th May
 - Blue crystal slip effect looks awful for platforming
 - Should crystals effect platforms?
-               ~We use machines at the moment to move platforms, shoot blue = move sideways, shoot red = move up
+               ~ We use machines at the moment to move platforms, shoot blue = move sideways, shoot red = move up
 
 - Crystals constantly powered by laser?
 - Red dot in switch, red beam flips switch up
@@ -129,5 +129,55 @@ Continuing
 - JSON saving stuff for value tweaks in scripts / music / paint values
 
 ### Week 11 - Monday 17th May
+Narrative Review
+- Must escape in a hurry
+- Checkpoints: Diaries, fires, flagpoles, any could work
+- Doors: No longer frozen over
+- Alien Tech: Computer interfaces contain logs
+- Machinery (Noncrystal powered): No longer powered, or hazardous
+- Machinery (Crystal): Different operations depending on the crystal powering it
+- Boxes in place of rocks?
+- Logs/records and analyses on crystals untouched
+- Bridges, railings, structures
+- Player
+    ~ Human antarctic explorer
+    ~ Aliens, expressed through lore and/or props
+- Levels in general
+    ~ At the moment, trying for tutorial / single path
+    ~ These are scalable and can be used in tandem later for
+    multiple solution rooms.
+    ~ Powered crystals could turn off/on over time, or be swapped?
+- First level
+    ~ Having blue beam powering it means player can't swap it, keeps
+    consistent with current rules
+
 
 ### Week 11 - Tuesday 18th May
+- Friday, Come half an hour early for unofficial playtest
+- Movement, let players lock on to platforms if they wanna land on it
+- Work on conveying properties through environmental design
+- Always be efficient with designs
+    ~Use as much as possible to convey state
+- Practice judicious redundancy
+- Frost / heat gathering on gun to convey player state
+    ~ Shudder or steaming on gun, sound feedback too
+- Music form filled in
+- Sprint goal
+    - 8pm Thursday
+- Fix scaling
+    ~ Use empty parent object of large scale, throw everything
+- 11am tomorrow - Design Meeting
+- Rayner and I meet on 11am Sunday to discuss tweaking and task splitting - attend if you have playtest data or design contributions
+- Monday - 3:15pm to finish Level design, well and truly assign tasks for audio and everything else
+- Another meeting again on Thursday, 
+- Trello card updates: Any tweaks / suggestions included under same card. (e.g. Title is "Issue: Player feels too slidey on ice", include
+    suggestions and updates in comments / checklists, move to review when you feel you've addressed it well enough) 
+- Review Trello use at some point
+- For the weekend at least:
+    - Charadey will implement IConditions
+    - Jason will work on death / death zones
+
+- Tweak list
+    ~ Camera tweaks (i.e. footstep sway, camera sway when dropping, jump sway)
+        ~Could just use a spring joint?
+    ~ PlayerController tweaks (player too slippery in ice, )
