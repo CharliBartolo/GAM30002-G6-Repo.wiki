@@ -6,3 +6,23 @@ Image. The flowchart for changes to be proposed, discussed, logged and implement
 https://docs.google.com/document/d/114dSKoQ_ByYiNkqdCherV2YoFf_UOCfjpDQB_VPyJF8/edit# Link to the Change Management Plan document.
 
 # Change Log Record
+
+### 17th May (Week 11)
+
+Members: All
+Change Log: 
+
+ - Cleaning up the GDD with old mechanics and updated mechanics to match the exact vision of the current direction.
+ - Specifics:
+    ~ Changed temperature direction to matter manipulation
+    ~ Better indicator that objects can be hit with beams
+    ~ Something on the gun / hologram to indicate objects can be interacted with by shooting
+    ~ Crystals charged by outside source
+    ~ Uncharged crystals stuck in ground / unmined
+    ~ Surface vent removed
+    ~ Water stuff removed
+    ~ Removed small crystal stuff
+    ~ Building removed
+    ~ Burning holes removed
+    ~ Hot springs removed
+    ~ Interactables charged replaced with current switch implementation
