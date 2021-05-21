@@ -1,6 +1,6 @@
 # Game Concept
 A young person while hiking in the tundra accidentally falls through an opening and finds themself trapped in a cave.
-Through their initial discoveries they found that experiments were conducted in these caves. Experiments that revolve around mysterious crystals and a gun that is able to freeze and heat objects to change their current state.
+Through their initial discoveries they found that alien experiments were conducted in these caves. Experiments that revolve around an alien tool that can manipulate objects and the environment by harnessing the power of mysterious crystals.
 Now you must use this device to make your way through the enigmatic underground and find your way out.
 
 
@@ -27,9 +27,12 @@ For players who enjoy a mixture of exploration and puzzle solving with non-linea
 The player can move around using basic first person controls (WASD keys/Controller Stick Input).
 The Camera will have some slight wobbles to affect the weight and mass of the player.
 Players will observe the environment to check what can be interacted with and attempt figuring out the next steps to a puzzle.
-Players will also need to figure out HOW to interact with those objects in order to progress.
+Players will also need to figure out how to interact with those objects in order to progress.
+Starting levels will be basic and linear before building to non-linear level design
+
 
 # Look and Feel
-A combination of saturated and desaturated colours are used to embrace the focus of warm and cold elements. A toon-shader will be applied as the post processing to give a unique artistic style on the visual elements of the game.
+A combination of saturated and desaturated colours are used to embrace the focus of red and blue elements. A toon shader will be applied as the post processing to give a unique artistic style on the visual elements of the game.
 Players will freely explore the space with the use of a first-person perspective character, with the expectation that players find fun ways to overcome the obstacles presented in each level.
+
 
