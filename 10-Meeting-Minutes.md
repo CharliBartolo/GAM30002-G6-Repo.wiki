@@ -235,3 +235,54 @@ Level design meeting minutes - 22nd May - Week 11.
     - Rectangular blocks rise for the left/harder path, door on the right opens for the easy path.
     - This gives players an opportunity to try the harder path, if they feel uncomfortable with it, they can take the easier route through the door.
  - Design meetings to be split with level/visual/etc, with pre-meeting agenda/breakdown to be posted ahead of time.
+
+### Week 12 - Monday 24th May
+ - Week 12 - Demo is the playable scene for Friday 28th May (Week 12) during class.
+
+ - Red light moved to the left to allow the light to influence the left shelves for the player to jump on.
+
+ - Pressure pads for the key object:
+    - Indent on the ground as an indicator.
+    - Players can interact with the pressure pads.
+    - 3 keys to unlock the end exit door.
+    - Different pressure pads to unlock separate paths.
+
+ - Pressure pads + red/blue crystals as the main components to engage with.
+
+ - Cylindrical room that has the theme of a spiral staircase to go up, knock a big box down to the ground level and put onto a pressure pad.
+
+ - Using the pressure pads in the main room opens up 2 paths, one left and one right.
+    - Rectangular blocks rise for the left/harder path, door on the right opens for the easy path.
+    - This gives players an opportunity to try the harder path, if they feel uncomfortable with it, they can take the easier route through the door.
+
+ - Design meetings to be split with level/visual/etc, with pre-meeting agenda/breakdown to be posted ahead of time.
+
+### Week 12 - Tuesday 25th May
+ - Substance has shit licensing.
+ - Need substance materials for hot/cold states.
+ - Global colour script for changing the crystal colours.
+ - This will help reduce the materials in the directory.
+ - IceShader to be used on more things.
+ - Art to be built:
+     - Tone down the height map on the ice material. - Lachlan
+ - Source more substance materials. - Lachlan
+     - Building a couple more cave block pieces. - Lachlan
+     - Previous Scene (not high priority) - Alien pillars in caves. – Lachlan
+     - Handrail on the upper pathway for the pressure pad. – pending pathway
+     - Upper pathway for pressure pad. -  Matt
+     - Fallen stalactites for the pillars in the main room. - Lachlan
+     - Stairs -Matt
+ - Pressure pad - Michael
+     - Structural pieces and panels - Matt
+     - Environmental elements
+     -  Alien specific props - Matt/Michael
+ - Implementing ready-made props - Matt
+ - Applying materials to current props - Matt
+
+ - Symbols are great.
+ - Changes with colour to help the crystal symbols.
+ - Vertical crystal shape made more vertical, clearly defining it apart from the horizontal one.
+ - Dark Souls as potential inspiration for the presentation of lore.
+ - Environmental storytelling over the winter break and semester 2.
+ - Michael to help with the model creation for the pressure pads.
+ - People will be in the bunker tomorrow.
