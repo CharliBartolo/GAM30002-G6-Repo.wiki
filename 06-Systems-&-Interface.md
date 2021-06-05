@@ -16,14 +16,20 @@ Coming soon.
 Coming soon.
 
 # Audio, Music, Sound Effects
-Audio composition and effects will be composed and managed by Aidan - Polytechnic, and Elliot Murphy and Michael Perry respectively.
+Audio composition and effects will be composed and managed by Aidan Black - Polytechnic, and Elliot Murphy and Michael Perry respectively.
 
-### Track list draft 01
- - Temperform Cave Ambience v1
- - Temperform Heat Variant NO SYNTH v1
- - Temperform Heat Variant v1
- - Temperform Ice Variant v1
- - Temperform Main Theme v1
+### Track list
+ - Temperform Cave Ambience v4
+ - Temperform Heat Variant v3 Drums and No Synth
+ - Temperform Heat Variant v3 Synth and Drums
+ - Temperform Ice Variant v2 Drums
+ - Temperform Ice Variant v4
+ - Temperform Main Variant v2 Drums
+ - Temperform Main Variant v2 No Drums
+ - Temperform Menu Music v4
+ - Temperform Sting 1_ Alien Weapon v4
+ - Temperform Sting 2_ Puzzle Complete v4
+ - Temperform Sting 3_ Upon Death v4
 
 # Help System
 Coming soon.
