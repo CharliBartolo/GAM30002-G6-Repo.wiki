@@ -32,4 +32,6 @@ The switches move platforms into the crystals are of effect. The player can then
 
 ![](https://i.imgur.com/R9nDmmr.png)
 
+The full training level from the opening room, to leaving into the larger main stage level.
+
 ### Main Event Level
