@@ -2,7 +2,7 @@ Welcome to the GAM30003-G6-Repo wiki!
 
 To play Temperform check our release!
 
-Please access the rest of the pages using the sidebar.
+Please read through the sidebar of content for any additional information.
 
 Enjoy the read for Temperform!
 
