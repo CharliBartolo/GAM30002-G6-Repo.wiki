@@ -13,7 +13,8 @@ Yes there are! We do not have them visible in game, but since you have so kindly
  - '**Pg Up**' - Skip to next level.
  - '**Pg Dn**' - Skip to next level.
 
-
+### Is this macOS support for Temperform?
+Temperform has been designed to operate on Windows operating systems, specifically tested in Windows 10. Currently there is no support for macOS and iOS devices. There are no plans for supporting these operating systems.
 
 
 # What Are The Controls?
