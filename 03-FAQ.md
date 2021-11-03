@@ -4,8 +4,7 @@
 This was a university student project created in the final year during 2021. With students graduating and separating, there are currently no plans to officially support this game beyond the release of 7th November 2021.
 
 ### I would like to contact someone regarding the development of this project.
-You can find member links and socials on our official page, https://swintemperform.com
-
+You can find member links and contact information on our [Official Page](https://swintemperform.com) and [Twitter](https://twitter.com/SwinTemperform)
 ### Are there any secret cheats for me to skip through content?
 Yes there are! We do not have them visible in game, but since you have so kindly asked here they are:
  - '**-**' - Skip to next checkpoint.
