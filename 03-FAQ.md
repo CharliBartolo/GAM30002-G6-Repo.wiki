@@ -6,6 +6,12 @@ This was a university student project created in the final year during 2021. Wit
 ### I would like to contact someone regarding the development of this project.
 You can find member links and socials on our official page, https://swintemperform.com
 
+### Are there any secret cheats for me to skip through content?
+Yes there are! We do not have them visible in game, but since you have so kindly asked here they are:
+ - '**-**' - Skip to next checkpoint.
+ - '**+**' - Skip to previous checkpoint.
+ - '**Pg Up**' - Skip to next level.
+ - '**Pg Dn**' - Skip to next level.
 
 
 
