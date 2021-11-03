@@ -1,5 +1,6 @@
-Control System
-PC controls
+# Control System
+
+## PC controls
 
     Left Mouse Click - Shoot Beamgun
     Right Mouse Click - Swap Beamgun Mode
@@ -17,9 +18,9 @@ PC controls
     A - Page Right
     D - Page Left
 
-Gamepad controls
+## Gamepad controls
 
-Xbox
+### Xbox
 
     Right Trigger - Shoot Beamgun
     Left Trigger - Swap Beamgun Mode
@@ -34,7 +35,7 @@ Xbox
     Right D-Pad - Page Right
     Left D-Pad - Page Left
 
-PlayStation
+### PlayStation
 
     Right Trigger - Shoot Beamgun
     Left Trigger - Swap Beamgun Mode
