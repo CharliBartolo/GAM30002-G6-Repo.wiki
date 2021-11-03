@@ -1,4 +1,4 @@
-Welcome to the GAM30003-G6-Repo wiki!
+Welcome to the repository for Team Perform's game, Temperform.
 
 To play Temperform check our release!
 
