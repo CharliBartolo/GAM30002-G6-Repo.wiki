@@ -1,4 +1,4 @@
-# Group 6
+# Team Perform
 - Charli Bartolo - Lead Programmer.
 - Aidan Black - Composer
 - Rayner Brandon - Programmer.
