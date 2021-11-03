@@ -1,4 +1,9 @@
-# Control System
+# Frequently Asked Questions
+
+
+# What Are The Controls?
+
+Our controls are largely similar to other standard first-person shooter games. We have support for X360, XONE, PS4 and PS5 controllers specifically. Other controllers can be tested, but you may encounter some inconsistencies outside of the aforementioned support.
 
 ## PC controls
 
