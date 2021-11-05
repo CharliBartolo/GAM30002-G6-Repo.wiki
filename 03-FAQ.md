@@ -37,6 +37,7 @@ Our controls are largely similar to other standard first-person shooter games. W
     Journal System:
     A - Page Right
     D - Page Left
+    T - Change font type
 
 ## Gamepad controls
 
@@ -54,6 +55,7 @@ Our controls are largely similar to other standard first-person shooter games. W
     Journal System:
     Right D-Pad - Page Right
     Left D-Pad - Page Left
+    Y - Change font type
 
 ### PlayStation
 
@@ -69,3 +71,4 @@ Our controls are largely similar to other standard first-person shooter games. W
     Journal System:
     Right D-Pad - Page Right
     Left D-Pad - Page Left
+    Triangle - Change font type
