@@ -27,7 +27,7 @@ Our controls are largely similar to other standard first-person shooter games. W
     Mouse - Look
     W - Move Forward
     S - Move Backwards
-    A- Move Right
+    A - Move Right
     D - Move Left
     Space - Jump
     Space (Hold) - Clamber
